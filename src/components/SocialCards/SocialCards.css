@@ -1,0 +1,87 @@
+/* Section */
+.social-section {
+  padding: 60px 20px;
+  text-align: center;
+  background: #f8f9fa;
+}
+
+.social-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+/* Grid layout for exactly 5 cards in one row */
+.social-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); /* 5 equal cards */
+  gap: 15px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Card styling */
+.social-card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s;
+  text-align: center;
+}
+
+.social-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Icons */
+.social-icon {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+/* Brand-specific icon colors */
+.social-icon.fab.fa-whatsapp { color: #25d366; }   /* WhatsApp green */
+.social-icon.fab.fa-instagram { color: #e1306c; }  /* Instagram pink */
+.social-icon.fab.fa-linkedin { color: #0077b5; }   /* LinkedIn blue */
+.social-icon.fab.fa-facebook { color: #1877f2; }   /* Facebook blue */
+.social-icon.fas.fa-envelope { color: #555; }      /* Email gray */
+
+/* Card text */
+.social-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.social-card p {
+  font-size: 0.85rem;
+  margin-bottom: 18px;
+  color: #555;
+  line-height: 1.4;
+}
+
+/* Buttons */
+.social-btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Button colors */
+.whatsapp { background: #25d366; color: white; }
+.whatsapp:hover { background: #1da851; }
+
+.instagram { background: #e1306c; color: white; }
+.instagram:hover { background: #c72b5f; }
+
+.linkedin { background: #0077b5; color: white; }
+.linkedin:hover { background: #005c8f; }
+
+.facebook { background: #1877f2; color: white; }
+.facebook:hover { background: #0f5ed2; }
+
+.email { background: #555; color: white; }
+.email:hover { background: #333; }

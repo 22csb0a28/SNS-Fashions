@@ -1,0 +1,53 @@
+nav {
+    width: 100%;
+    color: #fff;
+    padding: 10px 0; /* fixed */
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: transparent;
+    z-index: 1000; /* higher so navbar stays on top */
+}
+
+.logo {
+    width: 300px; /* adjust to fit nicely */
+    cursor: pointer;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 20px;
+    font-size: 16px;
+    cursor: pointer; /* makes it clickable */
+}
+
+nav ul li button.btn {
+    cursor: pointer;
+}
+
+.dark-nav {
+    background: #212EA0;
+    transition: 0.5s;
+}
+nav ul li.active {
+    color: #ffffff; /* White when active */
+    font-weight: bold; /* Optional */
+}
+
+nav ul li {
+    color: #ccc; /* default color */
+    transition: color 0.3s;
+}
+
+nav ul li:hover {
+    color: #fff; /* hover effect */
+}
